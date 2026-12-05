@@ -234,6 +234,18 @@ Advanced real-world application agent.
 
 ---
 
+## Independent Desktop Applications
+
+### Sahkarmi (Sahkarmi Team)
+
+- **Status**: Public release
+- **Platform**: Desktop (Windows 10/11, macOS)
+- **Links**: [Microsoft Store (Windows)](https://apps.microsoft.com/detail/9pd6bp3ngvst?mode=direct&hl=en-US&gl=IN), [Computer-use guide](https://sahkarmi.site/computer-use.html), [Source](https://github.com/ganguydhrubo/Sahkarmi)
+- **Key features**: Open-source AI coworkers that operate desktop apps and websites and ask for approval before sending, posting, submitting, or paying.
+- **Tags**: `desktop` `windows` `macos` `llm`
+
+---
+
 ## Browser Infrastructure Services
 
 ### Browserbase
