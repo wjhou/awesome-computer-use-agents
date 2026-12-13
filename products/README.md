@@ -234,6 +234,22 @@ Advanced real-world application agent.
 
 ---
 
+### Norditech AB - Incredible
+- **Location**: Jönköping, Sweden
+- **Status**: Generally Available
+- **Platform**: Desktop (macOS, Windows), Chrome & Edge extensions
+- **Pricing**: Subscription ($25-$500/month, 7-day free trial)
+- **Link**: [Website](https://www.incredible.one/)
+- **Tags**: `desktop` `browser` `macos` `windows` `cross-platform`
+
+**Key Features**:
+- Dedicated AI agents operating across browser sessions, local files (Word, Excel, PowerPoint, PDF), and 3,000+ app integrations
+- Plain Markdown workspace memory, scheduled routines, reusable skills, and MCP server support
+- Human-in-the-loop approval before sending messages, submitting forms, paying, or deleting
+- SOC 2 Type 2 audited and GDPR compliant
+
+---
+
 ## Browser Infrastructure Services
 
 ### Browserbase
@@ -283,3 +299,4 @@ Secure cloud-based browser for AI agents.
 | Twin | Web | Enterprise | Enterprise | Available |
 | HyperWrite | Browser | Consumers | Free-$45/mo | Available |
 | MultiOn | Web | Enterprise | API pricing | Available |
+| Incredible | Desktop/Browser | Founders/Teams | $25-500/mo | GA |
