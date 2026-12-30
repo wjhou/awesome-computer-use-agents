@@ -111,6 +111,18 @@ Visual GUI agent with GUI grounding pre-training.
 
 ---
 
+### TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters
+- **Author**: Sungguk Cha
+- **Date**: December 2026
+- **Link**: [arXiv:2612.44286](https://arxiv.org/abs/2612.44286)
+- **Code**: [Hugging Face](https://huggingface.co/sungguk/TickCUA-0.2M)
+- **Tags**: `model` `web` `grounding` `memory`
+
+A writer stores a visual key for a job when an alert matches a selected command. A pointer uses that key to find the job after sorting, when the alert is gone.
+
+**Evaluation**: The correct click changes when the alert order is reversed. On 512 new job lists the policy succeeds in both orders within 600 ms of activation in 97.51% of pairs across three fits.
+
+
 ## Mobile-Focused Models
 
 ### AppAgent: Multimodal Agents as Smartphone Users
