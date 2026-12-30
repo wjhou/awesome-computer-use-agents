@@ -226,6 +226,7 @@ The non-paper tables below now include a `Report` column that links to the gener
 | AutoGLM | Tsinghua/ChatGLM | Mobile Agent | 2k+ | `mobile` `android` `open-source` | [GitHub](https://github.com/THUDM/AutoGLM) | [Report](reports/ecosystem/frameworks-and-tools/mobile-agent-frameworks-autoglm.md) |
 | AppAgent | Tencent | Smartphone Agent | 5k+ | `mobile` `android` `multimodal` | [GitHub](https://github.com/TencentQQGYLab/AppAgent) | [Report](reports/ecosystem/frameworks-and-tools/mobile-agent-frameworks-appagent.md) |
 | Mobile-Agent | Alibaba X-PLUG | Mobile GUI Family | 3k+ | `mobile` `multi-agent` | [GitHub](https://github.com/X-PLUG/MobileAgent) | [Report](reports/ecosystem/frameworks-and-tools/mobile-agent-frameworks-mobile-agent.md) |
+| Jester | Project Monet | Desktop & Android Agent | <10 | `desktop` `android` `llm` | [GitHub](https://github.com/Projectmonetspace/Jester) | - |
 
 ### Multi-Agent Frameworks
 

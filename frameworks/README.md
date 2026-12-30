@@ -23,6 +23,21 @@ Open-source multimodal AI agent stack for desktop control.
 
 ---
 
+### Jester
+- **Organization**: Project Monet
+- **Stars**: <10
+- **Link**: [GitHub](https://github.com/Projectmonetspace/Jester)
+- **Tags**: `desktop` `android` `windows` `llm` `python` `kotlin`
+
+Open-source assistant that operates a computer and an Android phone with the model you choose.
+
+**Features**:
+- Runs on Windows, Linux (X11) and Android 11 or later
+- Works with hosted, local or OpenAI-compatible models
+- Asks before it sends, buys or deletes anything
+
+---
+
 ### OpenInterpreter
 - **Stars**: 50k+
 - **Link**: [GitHub](https://github.com/OpenInterpreter/open-interpreter)
