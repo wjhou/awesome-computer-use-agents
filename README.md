@@ -93,6 +93,7 @@ See [papers/surveys/](papers/surveys/) for detailed information.
 | Mobile-Agent-v3.5: Multi-platform Fundamental GUI Agents | arXiv 2026 | `model` `mobile` `desktop` `cross-platform` | [Paper](https://arxiv.org/abs/2602.16855) | [Report](reports/papers/models-and-architectures/mobile-agent-v3-5-multi-platform-fundamental-gui-agents.md) |
 | ShowUI-Aloha: Human-Taught GUI Agent | arXiv 2026 | `model` `human-demonstrations` `desktop` | [Paper](https://arxiv.org/abs/2601.07181) | [Report](reports/papers/models-and-architectures/showui-aloha-human-taught-gui-agent.md) |
 | OmegaUse: Building a General-Purpose GUI Agent for Autonomous Task Execution | arXiv 2026 | `model` `moe` `desktop` `mobile` | [Paper](https://arxiv.org/abs/2601.20380) | [Report](reports/papers/models-and-architectures/omegause-building-a-general-purpose-gui-agent-for-autonomous-task-execution.md) |
+| TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters | arXiv 2026 | `model` `web` `grounding` `memory` | [Paper](https://arxiv.org/abs/2612.44286) | [Details](papers/models/README.md#tickcua-a-real-time-computer-use-agent-with-02m-parameters) |
 
 See [papers/models/](papers/models/) for detailed information.
 
