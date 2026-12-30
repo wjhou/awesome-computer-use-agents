@@ -226,6 +226,7 @@ The non-paper tables below now include a `Report` column that links to the gener
 | AutoGLM | Tsinghua/ChatGLM | Mobile Agent | 2k+ | `mobile` `android` `open-source` | [GitHub](https://github.com/THUDM/AutoGLM) | [Report](reports/ecosystem/frameworks-and-tools/mobile-agent-frameworks-autoglm.md) |
 | AppAgent | Tencent | Smartphone Agent | 5k+ | `mobile` `android` `multimodal` | [GitHub](https://github.com/TencentQQGYLab/AppAgent) | [Report](reports/ecosystem/frameworks-and-tools/mobile-agent-frameworks-appagent.md) |
 | Mobile-Agent | Alibaba X-PLUG | Mobile GUI Family | 3k+ | `mobile` `multi-agent` | [GitHub](https://github.com/X-PLUG/MobileAgent) | [Report](reports/ecosystem/frameworks-and-tools/mobile-agent-frameworks-mobile-agent.md) |
+| ru-skydive | Modelseed Open Source | Windows 10/11 Native Rust Agent & MCP Server (84.5% WAA) | - | `desktop` `windows` `rust` `mcp` `open-source` | [GitHub](https://github.com/uniteonline/ru-open-skydive) | |
 
 ### Multi-Agent Frameworks
 
